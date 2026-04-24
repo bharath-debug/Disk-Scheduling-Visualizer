@@ -1,0 +1,5 @@
+{
+  "name": "Disk Scheduling Visualizer",
+  "description": "A comprehensive tool to visualize and analyze various disk scheduling algorithms like FCFS, SSTF, SCAN, and C-SCAN with real-time performance metrics.",
+  "requestFramePermissions": []
+}
